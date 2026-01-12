@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3D Animated Greeting Card</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card-container">
+    <div class="card" id="card">
+      <!-- Front Flap -->
+      <div class="card-front">
+        <h1>HELLO PRETTY! 🎉</h1>
+        <p>TOUCH HERE</p>
+      </div>
+
+      <!-- Left Flap -->
+      <div class="card-left"></div>
+
+      <!-- Right Flap -->
+      <div class="card-right"></div>
+
+      <!-- Inside Message -->
+      <div class="card-inside">
+        <h2>Get well soon!</h2>
+        <p>Hey Girl, I just wanted to remind you how amazing you are. I hope each day brings you closer to feeling better, and that your smile returns brighter than ever. Get well soon—I can’t wait to see you happy and healthy again!"</p>
+
+        <!-- Balloons -->
+        <div class="balloons">
+          <div class="balloon red"></div>
+          <div class="balloon blue"></div>
+          <div class="balloon yellow"></div>
+          <div class="balloon green"></div>
+        </div>
+
+        <!-- Confetti -->
+        <div class="confetti">
+          <span></span><span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span><span></span><span></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const card = document.getElementById('card');
+    card.addEventListener('click', () => {
+      card.classList.toggle('open');
+    });
+  </script>
+</body>
+</html>
